@@ -1,5 +1,3 @@
-# API
-
 Welcome to the overview of how BetterAC's API works.
 
 It's not finished yet, but you can already see some basics here.
